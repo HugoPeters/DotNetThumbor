@@ -68,7 +68,15 @@
             /// <summary>
             /// Change the output image format to be a GIF image.
             /// </summary>
-            Gif
+            Gif,
+            
+            Avif,
+            
+            Jxl,
+            
+            Tiff,
+            
+            Jp2
         }
 
         public enum ImageHorizontalAlign
